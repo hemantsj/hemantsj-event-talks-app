@@ -1,0 +1,44 @@
+[
+  {
+    "title": "The Future of JavaScript Frameworks",
+    "speakers": ["Jane Doe"],
+    "categories": ["JavaScript", "Frontend", "WebDev"],
+    "duration": 60,
+    "description": "A deep dive into the latest trends and future directions of popular JavaScript frameworks. We'll explore new features in React, Vue, and Svelte, and discuss what's next for the world of frontend development."
+  },
+  {
+    "title": "Building Scalable APIs with Node.js",
+    "speakers": ["John Smith"],
+    "categories": ["Node.js", "Backend", "API"],
+    "duration": 60,
+    "description": "Learn how to design and build RESTful APIs that are scalable, maintainable, and secure. This talk covers best practices for API design, authentication, and performance optimization in a Node.js environment."
+  },
+  {
+    "title": "Mastering CSS Grid and Flexbox",
+    "speakers": ["Emily White", "Chris Green"],
+    "categories": ["CSS", "Frontend", "Design"],
+    "duration": 60,
+    "description": "Unlock the power of modern CSS layouts. This session will provide a comprehensive guide to CSS Grid and Flexbox, showing you how to create complex and responsive layouts with ease."
+  },
+  {
+    "title": "Introduction to Machine Learning with Python",
+    "speakers": ["Alex Johnson"],
+    "categories": ["Python", "Machine Learning", "AI"],
+    "duration": 60,
+    "description": "A beginner-friendly introduction to the world of machine learning. We'll cover the basic concepts, walk through a simple project using Python and popular libraries like scikit-learn, and discuss real-world applications."
+  },
+  {
+    "title": "DevOps for Developers: A Practical Guide",
+    "speakers": ["Maria Garcia"],
+    "categories": ["DevOps", "CI/CD", "Cloud"],
+    "duration": 60,
+    "description": "This talk demystifies DevOps and provides practical advice for developers on how to incorporate DevOps practices into their workflow. We'll cover continuous integration, continuous deployment, and infrastructure as code."
+  },
+  {
+    "title": "The Art of Debugging",
+    "speakers": ["David Lee", "Sarah Brown"],
+    "categories": ["General", "Productivity", "Debugging"],
+    "duration": 60,
+    "description": "Effective debugging is a critical skill for any developer. This session will share tips, tricks, and strategies for finding and fixing bugs faster, from browser dev tools to advanced debugging techniques."
+  }
+]
